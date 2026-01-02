@@ -1,8 +1,8 @@
-const cacheName = "app-" + "a5eff16af9e672db66e369664f22572ec7f66067";
+const cacheName = "app-" + "8d6f1e7a43cd0ff6ff343a14de5e97898a6e0806";
 const resourcesToCache = ["/","/app.css","/app.js","/manifest.webmanifest","/wasm_exec.js","/web/app.wasm","/web/icon.svg","https://cdn.jsdelivr.net/npm/halfmoon@1.1.1/css/halfmoon.min.css"];
 
 self.addEventListener("install", (event) => {
-  console.log("installing app worker a5eff16af9e672db66e369664f22572ec7f66067");
+  console.log("installing app worker 8d6f1e7a43cd0ff6ff343a14de5e97898a6e0806");
 
   event.waitUntil(
     caches
@@ -28,7 +28,7 @@ self.addEventListener("activate", (event) => {
       );
     })
   );
-  console.log("app worker a5eff16af9e672db66e369664f22572ec7f66067 is activated");
+  console.log("app worker 8d6f1e7a43cd0ff6ff343a14de5e97898a6e0806 is activated");
 });
 
 self.addEventListener("fetch", (event) => {
